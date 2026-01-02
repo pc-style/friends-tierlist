@@ -8,10 +8,10 @@
  * @module
  */
 
-import type * as auth from "../auth.js";
 import type * as changelog from "../changelog.js";
 import type * as cleanup from "../cleanup.js";
 import type * as friends from "../friends.js";
+import type * as sessions from "../sessions.js";
 import type * as snapshots from "../snapshots.js";
 import type * as users from "../users.js";
 import type * as wrapped from "../wrapped.js";
@@ -23,10 +23,10 @@ import type {
 } from "convex/server";
 
 declare const fullApi: ApiFromModules<{
-  auth: typeof auth;
   changelog: typeof changelog;
   cleanup: typeof cleanup;
   friends: typeof friends;
+  sessions: typeof sessions;
   snapshots: typeof snapshots;
   users: typeof users;
   wrapped: typeof wrapped;

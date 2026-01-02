@@ -20,10 +20,10 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const [sessionToken, setSessionToken] = useState<string | null>(null);
   const [isTokenLoading, setIsTokenLoading] = useState(true);
 
-  const loginMutation = useMutation(api.auth.login);
-  const registerMutation = useMutation(api.auth.register);
-  const logoutMutation = useMutation(api.auth.logout);
-  const user = useQuery(api.auth.getMe, { sessionToken: sessionToken ?? undefined });
+  const loginMutation = useMutation(api.sessions.login);
+  const registerMutation = useMutation(api.sessions.register);
+  const logoutMutation = useMutation(api.sessions.logout);
+  const user = useQuery(api.sessions.getMe, { sessionToken: sessionToken ?? undefined });
 
   useEffect(() => {
     const stored = localStorage.getItem("sessionToken");
