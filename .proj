@@ -1,0 +1,17 @@
+{
+  "id": "friends-tierlist",
+  "name": "Friends Tier List",
+  "desc": "rank your friends in the classic tier list style",
+  "stack": [
+    "Next.js",
+    "React",
+    "Convex",
+    "Tailwind CSS",
+    "@dnd-kit",
+    "@auth/core"
+  ],
+  "status": "active",
+  "icon": "ClipboardList",
+  "github": "https://github.com/pc-style/friends-tierlist.git",
+  "link": null
+}
